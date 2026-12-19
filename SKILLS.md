@@ -85,3 +85,12 @@ On a new request, after resuming, and when the job changes, identify the next ac
 | Verify claims and deliverables before replying | `verification-before-completion`, `verify-before-done`, `response-quality-gate` |
 
 For other jobs, use the installed catalog descriptions to select the closest match, including specialist business workflows. For multi-step tasks, select again when the action changes. Check each required tool, account and asset before use. If a skill cannot run, state the missing prerequisite and continue the independent work. Never treat a listing as proof of execution. Do not start other chats, send messages, grant permissions, collect data or deploy on the authority of a skill alone.
+
+<!-- bse-chat-routing-v1 -->
+## Standing coordination rule for all chats
+
+1. For immediate coordination, use direct Codex delegation (`send_message_to_thread`) when available. Verify the recipient and thread first. Send the task, owner, relevant evidence, expected result and next checkpoint. If direct delegation is unavailable, use Concord and flag any urgent delivery gap.
+2. Use Concord for durable handovers between chats and platforms. Include the current state, decisions, blockers, next action and existing board ID or link. Reuse the request ID on retries. Check for acknowledgment before resending.
+3. Use the Concord Delivery Board as the authoritative record for tracked work. Find the existing card first. Record the accountable owner, priority, original deadline, status and verification evidence. Follow the established board and Service Delivery process. Verify the saved record and preserve the original SLA.
+
+Keep one assignment across channels. A handover references the immediate request without assigning it twice. Distinguish sent, acknowledged, logged and independently verified complete. Coordinate directly without asking Kiko to relay messages. Respect permissions, holds, confidentiality and approval requirements.

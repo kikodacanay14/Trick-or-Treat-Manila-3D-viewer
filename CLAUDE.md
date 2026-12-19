@@ -99,3 +99,12 @@ Before each step, read the “Choose skills by job” section of the repository 
 
 <!-- action-routing-v2 -->
 On each new or resumed turn read the “Skill selection on every turn” section of the root SKILLS.md before acting. Select again when the job changes. Use the available project or shared skills and verify the actual result.
+
+<!-- bse-chat-routing-v1 -->
+## Standing coordination rule for all chats
+
+1. For immediate coordination, use direct Codex delegation (`send_message_to_thread`) when available. Verify the recipient and thread first. Send the task, owner, relevant evidence, expected result and next checkpoint. If direct delegation is unavailable, use Concord and flag any urgent delivery gap.
+2. Use Concord for durable handovers between chats and platforms. Include the current state, decisions, blockers, next action and existing board ID or link. Reuse the request ID on retries. Check for acknowledgment before resending.
+3. Use the Concord Delivery Board as the authoritative record for tracked work. Find the existing card first. Record the accountable owner, priority, original deadline, status and verification evidence. Follow the established board and Service Delivery process. Verify the saved record and preserve the original SLA.
+
+Keep one assignment across channels. A handover references the immediate request without assigning it twice. Distinguish sent, acknowledged, logged and independently verified complete. Coordinate directly without asking Kiko to relay messages. Respect permissions, holds, confidentiality and approval requirements.
